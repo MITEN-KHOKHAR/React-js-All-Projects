@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+
+
+body {
+  /* background-color: var(--color-blue-950); */
+  background-color: aqua;
+  background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8));
+  background-image: url(../src/assets/bg-screenTwo.jpg);
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-position: top;
+  font-family: "Poppins", sans-serif;
+}
+
+
+.weather-icon {
+  width: 100px;
+  margin: 0 auto;
+}
+
+.temperature {
+  color: #fff;
+  font-size: 40px;
+  line-height: 1;
+  display: block;
+  text-align: center;
+  font-weight: 600;
+  padding-top: 20px;
+}
+
+.location {
+  color: #fff;
+  font-size: 28px;
+  text-align: center;
+  padding-top: 5px;
+}
+
+.weather-data-show {
+  width: 100%;
+  margin-top: 20px;
+  color: #fff;
+  display: flex;
+  justify-content: space-around;
+}
+
+.weather-data-show .col {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.weather-data-show .col spna {
+  display: block;
+  font-size: 16px;
+}
+
+.weather-data-show .col img {
+  width: 26px;
+}
+
+.error-show {
+  background-color: #fff;
+  padding: 5px;
+  display: flex;
+}
+
+.error-show img {
+  width: 60%;
+}
+
+.error-show>p {
+  display: block;
+}
